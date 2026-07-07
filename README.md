@@ -1,33 +1,51 @@
-### LMS
+# LMS Management System
 
-Learning Management System
+## Overview
+A Learning Management System (LMS) developed using the Frappe Framework during my internship at Dexqbit Solutions.
 
-### Installation
+## Features
+- Student Management
+- Course Management
+- Subject Management
+- Instructor Management
+- Enrollment Management
+- Timetable Management
+- Dashboard Charts
+- Attendance Reports
+- Workspace Customization
+- Student API Development
+- Postman API Testing
 
-You can install this app using the [bench](https://github.com/frappe/bench) CLI:
+## Technologies Used
+- Frappe Framework
+- Python
+- MariaDB
+- JavaScript
+- HTML/CSS
+- Git & GitHub
+- Postman
 
-```bash
-cd $PATH_TO_YOUR_BENCH
-bench get-app $URL_OF_THIS_REPO --branch develop
-bench install-app lms
-```
+## API Endpoint
 
-### Contributing
+GET /api/method/lms.api.get_students
 
-This app uses `pre-commit` for code formatting and linting. Please [install pre-commit](https://pre-commit.com/#installation) and enable it for this repository:
+Returns the list of registered students.
 
-```bash
-cd apps/lms
-pre-commit install
-```
+## Key Learnings
+- Custom DocType Creation
+- Role Permission Management
+- Workspace Development
+- Dashboard Chart Creation
+- Report Building
+- API Development
+- API Testing using Postman
+- Git and GitHub Version Control
 
-Pre-commit is configured to use the following tools for checking and formatting your code:
+## Internship
+Company: Dexqbit Solutions
 
-- ruff
-- eslint
-- prettier
-- pyupgrade
+Intern: Meenakshi Nair
 
-### License
-
-mit
+## Author
+Meenakshi Nair
+B.Tech Computer Science and Engineering
