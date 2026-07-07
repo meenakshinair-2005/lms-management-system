@@ -1,0 +1,21 @@
+{
+ "cards": [],
+ "charts": [
+  {
+   "chart": "student count",
+   "width": "Half"
+  }
+ ],
+ "creation": "2026-06-24 17:39:05.114490",
+ "dashboard_name": "studentscount",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2026-06-24 17:39:05.114490",
+ "modified_by": "Administrator",
+ "module": "LMS",
+ "name": "studentscount",
+ "owner": "Administrator"
+}

@@ -1,0 +1,25 @@
+<h1>Available Courses</h1>
+
+<table border="1">
+    <tr>
+        <th>Course</th>
+        <th>Available Seats</th>
+        <th>Academic Year</th>
+        <th>Enrollment End Date</th>
+        <th>Action</th>
+    </tr>
+
+    {% for course in courses %}
+    <tr>
+        <td>{{ course.course_name }}</td>
+        <td>{{ course.available_seats }}</td>
+        <td>{{ course.academic_year }}</td>
+        <td>{{ course.enrollment_end_date }}</td>
+        <td>
+            <a href="/enroll?course={{ course.name }}">
+                Enroll
+            </a>
+        </td>
+    </tr>
+    {% endfor %}
+</table>

@@ -1,0 +1,159 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"CY_-PaoTMv\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\">LMS Management</span>\", \"col\": 12}}, {\"id\": \"MVF956MKyB\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"LMS Course\", \"col\": 3}}, {\"id\": \"kgKDaAEUeR\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"LMS Student\", \"col\": 3}}, {\"id\": \"9SZWlvYDDD\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"LMS Enrollment\", \"col\": 3}}, {\"id\": \"2crY_k4wi7\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Academic Year\", \"col\": 3}}, {\"id\": \"ucEG80vhfG\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"LMS Department\", \"col\": 3}}, {\"id\": \"17JIUVnLKp\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"LMS Subject\", \"col\": 3}}, {\"id\": \"i105Rrfpwc\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"LMS Instructor\", \"col\": 3}}, {\"id\": \"K-CTyoBfFR\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"LMS Timetable\", \"col\": 3}}, {\"id\": \"students_chart\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Students Per Course\", \"col\": 12}}]",
+ "creation": "2026-06-17 22:27:41.145094",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "LMS Management",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "LMS Course",
+   "link_count": 0,
+   "link_to": "LMS Course",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "LMS Student",
+   "link_count": 0,
+   "link_to": "LMS Student",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "LMS Enrollment",
+   "link_count": 0,
+   "link_to": "LMS Enrollment",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Academic Year",
+   "link_count": 0,
+   "link_to": "Academic Year",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "LMS Department",
+   "link_count": 0,
+   "link_to": "LMS Department",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "LMS Subject",
+   "link_count": 0,
+   "link_to": "LMS Subject",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "LMS Instructor",
+   "link_count": 0,
+   "link_to": "LMS Instructor",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "LMS Timetable",
+   "link_count": 0,
+   "link_to": "LMS Timetable",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-06-24 17:30:15.141320",
+ "modified_by": "Administrator",
+ "module": "LMS",
+ "name": "LMS Management",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 6.0,
+ "shortcuts": [
+  {
+   "doc_view": "List",
+   "label": "LMS Course",
+   "link_to": "LMS Course",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "List",
+   "label": "LMS Student",
+   "link_to": "LMS Student",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "List",
+   "label": "LMS Enrollment",
+   "link_to": "LMS Enrollment",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "List",
+   "label": "Academic Year",
+   "link_to": "Academic Year",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "List",
+   "label": "LMS Department",
+   "link_to": "LMS Department",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "List",
+   "label": "LMS Subject",
+   "link_to": "LMS Subject",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "List",
+   "label": "LMS Instructor",
+   "link_to": "LMS Instructor",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "List",
+   "label": "LMS Timetable",
+   "link_to": "LMS Timetable",
+   "type": "DocType"
+  }
+ ],
+ "title": "LMS Management"
+}

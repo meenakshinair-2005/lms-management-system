@@ -1,0 +1,53 @@
+<h1>Student Enrollment Form</h1>
+
+{% if message %}
+<p>
+    <b>{{ message }}</b>
+</p>
+{% endif %}
+
+<form method="POST">
+
+    <input type="hidden"
+           name="csrf_token"
+           value="{{ frappe.session.csrf_token }}">
+
+    <p>
+        <label>Student Name</label><br>
+        <input type="text"
+               name="student_name"
+               required>
+    </p>
+
+    <p>
+        <label>Email</label><br>
+        <input type="email"
+               name="email"
+               required>
+    </p>
+
+    <p>
+        <label>Phone</label><br>
+        <input type="text"
+               name="phone">
+    </p>
+
+    <p>
+        <label>Department</label><br>
+        <input type="text"
+               name="department">
+    </p>
+
+    <p>
+        <label>Course</label><br>
+        <input type="text"
+               name="course"
+               value="{{ course }}"
+               readonly>
+    </p>
+
+    <button type="submit">
+        Submit
+    </button>
+
+</form>
